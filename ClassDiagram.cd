@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GitProje.Entities.SecurityCamera">
+    <Position X="4.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAACAAAAAAAAAAAAEAAQAAAgAgAAAA=</HashCode>
+      <FileName>Entities\SecurityCamera.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.142" />
+  </Class>
+  <Class Name="GitProje.Entities.SmartDevice">
+    <Position X="6.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAIAAAAAQAAQgAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>Entities\SmartDevice.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GitProje.Entities.SmartLight">
+    <Position X="6.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAQACAAAAAAIA=</HashCode>
+      <FileName>Entities\SmartLight.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.125" />
+  </Class>
+  <Class Name="GitProje.Entities.SmartThermostat">
+    <Position X="8.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAQAAAAAgEQAA=</HashCode>
+      <FileName>Entities\SmartThermostat.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.1" />
+  </Class>
+  <Interface Name="GitProje.Contrats.IConnectable">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAA=</HashCode>
+      <FileName>Contrats\IConnectable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GitProje.Contrats.IDevice">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>Contrats\IDevice.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GitProje.Contrats.ISchedulable">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Contrats\ISchedulable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
